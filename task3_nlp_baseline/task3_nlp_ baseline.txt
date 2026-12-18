@@ -1,0 +1,22 @@
+TASK 3: NLP BASELINE
+
+Objective To build a text classification model using TF-IDF and Logistic Regression.
+
+Text Preprocessing
+
+Convert text into lowercase.
+Remove unnecessary punctuation.
+Clean and prepare text data.
+Convert text into numerical features using TF-IDF.
+Model Used
+TF-IDF Vectorizer
+Logistic Regression
+Model Evaluation The model is evaluated using:
+Accuracy
+Precision
+Recall
+F1 Score
+Confusion Matrix
+Prediction The trained model predicts the category or sentiment of new customer feedback.
+
+Conclusion TF-IDF combined with Logistic Regression provides a simple NLP baseline for text classification. The model can be improved using word embeddings and transformer-based models.
