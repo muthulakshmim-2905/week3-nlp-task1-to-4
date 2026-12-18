@@ -1,0 +1,9 @@
+TASK 4: DECISION FRAMEWORK AND PROPOSAL
+============================================================
+
+                                    Problem                            Input Type                      Output Type Latency   Cost Explainability                   Tool Choice                          Human Review           AI Should Not Be Used
+                GST calculation on invoices              Invoice amount, GST rate     GST amount and total invoice     Low    Low           High Rule-based Python calculation          Review for complex tax cases      Final tax filing decisions
+       Current leave balance of an employee Employee attendance and leave records          Available leave balance     Low    Low           High       SQL database and Python           HR approval for corrections         Official leave approval
+                 Ranking resumes for a role            Resume and job description            Ranked candidate list  Medium Medium           High     NLP and semantic matching HR must review shortlisted candidates          Final hiring decisions
+Answering questions from a 60-page contract  Contract document and user questions Answers with relevant references  Medium Medium           High                  RAG with LLM        Legal team must verify answers           Final legal decisions
+             Forecasting next month's sales                 Historical sales data          Predicted sales figures  Medium Medium           High  Time Series Forecasting / ML     Sales manager reviews predictions Automatic financial commitments
